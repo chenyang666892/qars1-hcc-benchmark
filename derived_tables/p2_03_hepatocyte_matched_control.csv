@@ -1,0 +1,3 @@
+cohort,target,n,pool,QARS1_r,n_ctrl,k_in_set,controls_exceeding,rank,denom,empirical_P,ctrl_median,percentile_signed
+TCGA,HEPATOCYTE_27,342,A_exclude_set,-0.3556,337,0,35,36,338,0.10650887573964497,-0.1144,9.2
+TCGA,HEPATOCYTE_27,342,B_include_set,-0.3556,337,0,35,36,338,0.10650887573964497,-0.1144,9.2

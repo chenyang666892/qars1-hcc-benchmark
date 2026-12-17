@@ -1,0 +1,5 @@
+"programme","n_cells","obs_d","control_median","control_q95","empirical_p","n_controls","n_candidates"
+"score_OXPHOS",359,0.586,0.525,0.75,0.3606,268,268
+"score_Aminoacyl_tRNA",359,0.123,0.045,0.301,0.4684,268,268
+"score_UPR",359,0.462,0.285,0.488,0.0706,268,268
+"score_Glycolysis",359,0.348,0.356,0.559,0.5242,268,268

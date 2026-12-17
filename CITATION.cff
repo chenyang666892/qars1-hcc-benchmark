@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the article and this repository."
+title: "QARS1/HCC benchmark: analysis code and derived result tables"
+authors:
+  - family-names: Ma
+    given-names: Chenyang
+  - family-names: Xia
+    given-names: Guojun
+  - family-names: Huang
+    given-names: Hao
+year: 2026
+version: 1.0.0
+license: MIT

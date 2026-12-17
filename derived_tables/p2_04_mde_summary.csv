@@ -1,0 +1,4 @@
+cohort,endpoint,n,events,covariates,R2,alpha,MDE_per_SD
+TCGA-LIHC,OS,309,75,"age, sex, stage_bin, grade_bin",0.0718,0.05,1.4
+GSE14520,OS,219,84,"age, sex, TNM dummies",0.0916,0.05,1.38
+GSE14520,OS family (19 genes),219,84,"age, sex, TNM dummies",0.0916,0.00263,1.55
